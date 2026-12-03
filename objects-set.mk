@@ -1,1 +1,0 @@
-CFLAGS-libnd-race-o := -fPIC
